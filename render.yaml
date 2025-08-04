@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: signal-bot-cron
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
+    schedule: "*/15 * * * *"
